@@ -11,9 +11,9 @@
 
 | № | Тема |
 |:-:|------|
-| 1 | [📁 Массивы](lab5_arrays) |
-| 2 | [📁 Указатели](lab6_pointers) |
-| 3 | [📁 Функции](lab7_functions) |
-| 4 | [📁 Препроцессор](lab8_preprocessor) |
-| 5 | [📁 Работа с Git](lab9_git) |
-| 6 | [📁 Структуры](lab10_struct) |
+| 5 | [📁 Массивы](lab5_arrays) |
+| 6 | [📁 Указатели](lab6_pointers) |
+| 7 | [📁 Функции](lab7_functions) |
+| 8 | [📁 Препроцессор](lab8_preprocessor) |
+| 9 | [📁 Работа с Git](lab9_git) |
+| 10 | [📁 Структуры](lab10_struct) |
